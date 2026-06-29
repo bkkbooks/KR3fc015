@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第一卷圓城圖式總率名號今問正數識別雜記附新設四率第二卷正率一十四問第三卷
+  hash: sha256:c8dd8480cb209e9d7cd2140a2e12d45d98255d9fc00674bd715939dfc8df8a7d
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:76b609f39450b758c2eec754431f0d1358b07b99f2ce9c56c870642467331a8a

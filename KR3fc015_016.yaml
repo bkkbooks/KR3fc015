@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第八卷明𠦟後一十六問第九卷上大斜四問第九卷下大和八問第十卷三事和八問第十一卷
+  hash: sha256:db779966e284ae1bbc4fde0302952ad911ab4bf0c961a396f0ea2c34ab4973bc
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:604588a493dd0f49bf4b9eaba34c342c32e32d0f9c6bb007ac2141ef0efa1e46

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/349
+seq: 349
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:c710c0efd320413d6d655819b4c4e295859998a14802f3698094f2a06de7d048

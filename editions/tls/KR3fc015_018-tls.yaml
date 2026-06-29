@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 雜糅一十八問第十二卷之分一十四問測圓海鏡目錄
+  hash: sha256:24fd47b421aba472e52077880a1efc5c9d44ab86438e13867e38c02ba5faedb5
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:1d106ab5e5afce569c57b1b5951f1138beb5e57575ea651c56e7b8ee2e98fb67

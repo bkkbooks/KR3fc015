@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/126
+seq: 126
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二勾股和二百七十二較一百一十二勾弦和二百八十八較一百二十八股弦和四百較一十六弦較和三百二十較九十六弦和和四百八十較六十四叀弦二十六勾一十股二十四勾股和三十四較一十四勾弦和三十六較一十六股弦和五十較二弦較和四十較一十二弦和和六十較八以上二率城徑與今問正數同新設第三率通弦一千四百勾三百九十二股一千三百四十四勾股和一千七百三十六較九百五十二
+  hash: sha256:6b4ee2ee9ebe9b60324b66b4a7dde66db9e3cc36f4e69cf9ba8274c049455a6e
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:306a21d1b7c898599bda8d0bff8e76b7b136bcf81cac888752bcf742571310c9

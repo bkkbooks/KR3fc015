@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/266
+seq: 266
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 和也底勾得明勾即黃長弦也黃長股即圓徑明弦上三事和即大差立天元一為明勾以和步乘底勾得以明勾除之得為底股底弦和也內減和步餘為黃長股弦和也以天元加底勾得為黃長弦以減黃長股弦和餘為圓徑倍底勾內減圓徑得為兩個小差於上以和步加天元得為一個大差於下上下相乘得下式為圓徑冪寄左然後以天元乘底勾又四之得為同數與寄左相消得下式開立方得七十二步即明勾也合問元和李鋭覆校敬齊先生測圓海鏡卷第四
+  hash: sha256:ac346ac90774b47db59ab389f4687dd8dc3d081b7f3911637d94cdf6a177aa2e
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:0fb2ff3637f0b21da6351d6961c542f46807c4d3f5f755278ab8317265049124

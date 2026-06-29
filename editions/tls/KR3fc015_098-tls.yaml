@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/98
+seq: 98
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以明和爲明弦明黃共則明雙差爲之較以叀和爲叀弦叀黃共則叀雙差爲之較也明和又爲高差虛弦共又爲極差與明叀二勾共數叀和又爲平差少於虛弦數又爲極差少於明叀二股數半之三事和內加半黃方卽勾股共若減之則弦也半圓徑內加半虛黃卽虛和減半虛黃卽虛弦也又以半虛黃加明和卽高股以半虛黃加叀和卽平勾也加明股則明弦加叀股則叀弦也減明勾則明黃減叀股則叀黃也以虛黃加明黃則爲虛股以加叀黃則虛勾也右諸率互見高弦叀弦共爲極弦其差卽虛弦極差共也高股叀股共爲高弦其差卽虛股高差共也高勾叀勾共爲平弦其差卽半徑內減叀勾也高和叀和共爲極和其差
+  hash: sha256:a32f9a3c46c50d74c3a1f294642d6a228a8bf88fc0db8bdbfd0e4fae8c1451dd
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:0b70665814a6396cd69dc9a6baee2fda136d7f3e44f82a0019b889eff9ee411b

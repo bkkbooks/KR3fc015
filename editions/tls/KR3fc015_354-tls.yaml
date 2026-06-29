@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/354
+seq: 354
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 差冪而半之得下爲大股也內寄小差分母乃置共步在地以大股乘之得合大弦除不除便以此爲小股也寄大弦分母又置共步以甲東行乘之得合以大弦除不除便以此爲小勾而又以元分母小差乘之得爲同分小勾也只寄大弦分母注其大弦內元帶小差分母其大勾內卻無分母故母故今復以小差通之齊同其分母也又置共步以大弦通之得同分小弦也三位相併得爲城徑也內有大寄左弦分母然後置天元城徑以大弦分母通之得爲同數與左相消得開立方得二百四十步卽城徑也合問元和李銳覆校敬齋先生測圓海鏡細草卷第六
+  hash: sha256:65e39b2aefa467622afbbf90a29e381c7164271292f26211c35cd5d7cb649259
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:a55e5147190093a5f8adcdc7b89d8ffcdf6a0ee3c7e1f69fd0d908d721751e97

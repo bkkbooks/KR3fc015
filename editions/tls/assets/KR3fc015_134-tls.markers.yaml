@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/markers/134
+seq: 134
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc015_tls_001-p58.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup55, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 14, content: '', id: KR3fc015_tls_001-p58.s2}
+  - {type: line-break, offset: 14, content: '', id: KX_2_dup58, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR3fc015_tls_001-p58.s3}
+  - {type: line-break, offset: 24, content: '', id: KX_3_dup57, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: 'tls:seg', offset: 36, content: '', id: KR3fc015_tls_001-p58.s4}
+  - {type: line-break, offset: 36, content: '', id: KX_4_dup57, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: 'tls:seg', offset: 48, content: '', id: KR3fc015_tls_001-p58.s5}
+  - {type: line-break, offset: 48, content: '', id: KX_5_dup57, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: punctuation, offset: 53, content: ○, id: KR3fc015_tls_134-bkkpn1}
+  - {type: 'tls:seg', offset: 61, content: '', id: KR3fc015_tls_001-p58.s6}
+  - {type: line-break, offset: 61, content: '', id: KX_6_dup57, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: punctuation, offset: 64, content: ○, id: KR3fc015_tls_134-bkkpn2}
+  - {type: punctuation, offset: 64, content: ○, id: KR3fc015_tls_134-bkkpn3}
+  - {type: 'tls:seg', offset: 65, content: '', id: KR3fc015_tls_001-p58.s7}
+  - {type: line-break, offset: 65, content: '', id: KX_7_dup57, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: punctuation, offset: 72, content: ○, id: KR3fc015_tls_134-bkkpn4}
+  - {type: 'tls:seg', offset: 79, content: '', id: KR3fc015_tls_001-p58.s8}
+  - {type: line-break, offset: 79, content: '', id: KX_8_dup57, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: 'tls:seg', offset: 94, content: '', id: KR3fc015_tls_001-p58.s9}
+  - {type: line-break, offset: 94, content: '', id: KX_9_dup57, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: 'tls:seg', offset: 95, content: '', id: KR3fc015_tls_001-p58.s11}
+  - {type: line-break, offset: 95, content: '', id: KX_11_dup58, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: punctuation, offset: 100, content: ○, id: KR3fc015_tls_134-bkkpn5}
+  - {type: 'tls:seg', offset: 107, content: '', id: KR3fc015_tls_001-p58.s12}
+  - {type: line-break, offset: 107, content: '', id: KX_12_dup58, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 122, content: '', id: KR3fc015_tls_001-p58.s13}
+  - {type: line-break, offset: 122, content: '', id: KX_13_dup57, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 123, content: '', id: KR3fc015_tls_001-p58.s14}
+  - {type: line-break, offset: 123, content: '', id: KX_14_dup56, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 138, content: '', id: KR3fc015_tls_001-p58.s15}
+  - {type: line-break, offset: 138, content: '', id: KX_15_dup56, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 139, content: '', id: KR3fc015_tls_001-p58.s16}
+  - {type: line-break, offset: 139, content: '', id: KX_16_dup56, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 153, content: '', id: KR3fc015_tls_001-p58.s17}
+  - {type: line-break, offset: 153, content: '', id: KX_17_dup55, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 154, content: '', id: KR3fc015_tls_001-p58.s18}
+  - {type: line-break, offset: 154, content: '', id: KX_18_dup55, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 168, content: '', id: KR3fc015_tls_001-p58.s19}
+  - {type: line-break, offset: 168, content: '', id: KX_19_dup56, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  back: []
+hash: sha256:ec077958910e1696ad792c9b3afb61355301e5d4bff17453da6d40912bb75b11

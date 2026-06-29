@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/406
+seq: 406
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 丙丁共內減半徑即黃廣弦也黃長弦黃廣弦二數相減餘為兩個皇極差也乃立天元為城徑半之副置二位上以減於甲乙共數得即黃長弦也以自之得為黃長弦冪也內減天元一冪餘得下式為勾方差冪也下位以減於丙丁共得下式即黃廣弦也以自之得為黃廣弦冪也內減天元一冪餘得為殷方差冪也再以勾方差冪股方差冪相乘得為徑冪寄左然後以天元為冪又以冪自之與左相消得下式開三乘方得二百四十步即城徑也合問敬齊先生測圓海鏡細草卷第七元和李鋭覆校
+  hash: sha256:55d82b2eca2fdbd02efb3a5be9ab75a1a08bccfb62899c355bbf70dfc2c2a9a3
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:9f53dda3e86243ea62b959cd31bb33dc24ce3c3c70f586d9809d6458ec7ed7ed

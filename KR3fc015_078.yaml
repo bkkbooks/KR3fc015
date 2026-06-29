@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/78
+seq: 78
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 虛弦也若以相減即虛差也大差和小差和二數相併即大弦虛弦共也二數相減即中差虛差共也又半之併數即為極弦虛弦共也又為高弦平弦共又為皇極勾股共也大差差小差差二數相併即兩個皇極差又為大差弦內減小差弦也二數相減而半之即是皇極弦上減圓徑也即傍差右大小差大差差小差差虛差共為一個通差高平極三差共亦同上明差叀虛三差共為一個極差也諸黃方面亦仿此邊黃內減底黃即虛差黃廣黃內減黃長黃即二虛差高黃內減平黃即虛差蓋高黃即虛股平黃即虛勾也大差黃內減小差黃即二虛差蓋大差黃即二明勾小差黃即二叀股也明黃內減叀黃餘即虛差叀弦上三差合成一個虛黃方
+  hash: sha256:fe19622e25fa880d5bc77c59b85d01ec5ae02f0db6bade93d2cdf37f48ec3b87
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:275a4f95a04c2a4c04815ffb8ba66ebd55367e7d1c2ebbae59c00e42d2ff0209

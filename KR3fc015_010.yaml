@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海鏡之義也昔半山老人集唐百家詩選自謂廢日力於此良可惜明道先生以上蔡謝君記誦為玩物喪志夫文史尚矣猶之為不足貴況九九賤技能乎嗜好酸醎平生每痛自戒敕竟莫能已類有物憑之者吾亦不知其然而然也故嘗私為之解曰由技兼於事者言之夷之禮夔之樂亦不免為一技由技進乎道者言之石之斤扁之輪非聖人之所與乎覽吾之編察吾苦心其憫我者當百數其笑我者當千數乃若吾之所得則自得焉耳寧復為人憫笑計哉戊申秋九月晦日欒城李冶序
+  hash: sha256:950d759478960db8a05e93132264cc7912e20d9d872928a9f7fa4d86f92e95b6
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:4b0b98c596929ecbd9cda25e718dd8acb8cfb1b61b1cf9e4330d447ab847d778

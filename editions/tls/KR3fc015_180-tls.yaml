@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/180
+seq: 180
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 而草則存其義以俟知者二者相須不可偏廢顧應祥僅演其開方乘除之數而去其細草蓋亦不得其理矣敬齋先生測圓海鏡細草卷第二元乎李銳覆校
+  hash: sha256:482edbdeba53d1c71beff61f17fece687772c7787c4e5b8aa2cb5b8339d04c71
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:283827ffd5db35924d8de06b9284afadbb7e47516c476bfaa12762e069364cc4

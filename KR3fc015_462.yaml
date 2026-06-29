@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/462
+seq: 462
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弦餘為皇極弦上減一徑也立天元一為圓徑減於共步得為皇極和也以自之得於上弦內減共步餘又以天元加之為皇弦以自之得減上位餘得為兩個皇直積寄左乃以天元乘皇弦得下式為同數與左相消得平方而一得二百四十步即城徑也合問敬齊先生測圓海鏡細草卷第九上元和李鋭覆校
+  hash: sha256:64880b4a1058c1483fb8d631f52e60259973d5eb23a6bc6cc27510003bb9a381
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:3cd7f1c1368fbedeede72247309da54263daa4cec0abc19747f1f2dd3d5719b3

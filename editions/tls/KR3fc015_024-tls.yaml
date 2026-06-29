@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 川之地爲下平弦川之夕爲股夕之地爲勾天之月爲大差弦天之坤爲股坤之月爲勾山之地爲小差弦山之艮爲股艮之地爲勾日之川爲皇極弦日之心爲股心之川爲勾月之山爲太虛弦月之水爲股
+  hash: sha256:e2a6a7f6300cf18cbbf54c01eab710623dde250abc1e4966c3ca6e87aa34201f
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:5afce72feb10717ba880e0db1601cbb3a9778170774a98ed0834cd95f6e58a70

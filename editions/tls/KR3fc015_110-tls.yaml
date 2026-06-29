@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/110
+seq: 110
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 此不能立算然其中亦有止合今問正數而於它率不通者案卷第十一第十一問草曰此問所求城徑與諸問竝同其勾股則與前後諸率不同今特爲此草者欲使後學有以考較諸率當否也今據卷第八第十五問法所稱勾股各率依總率名號新設四率於後以考較之其勾八股十五之率卽今問正數所用故不具新設第一率通弦六百勾三百六十股四百八十勾股和八百四十較一百二十勾弦和九百六十較二百四十股弦和一千八十較一百二十弦較和七百二十較四百八十弦和和一千四百四十較二百四十邊弦四百五十勾二百七十股三百六十
+  hash: sha256:83760b9183b6ee8fa7ed7b193d7eca74afb1d2f35999f620faf0fbda8f64187e
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:4ee08c174d9306e2d1a700e6bf5560fe51653b0056d1aac2bc10b72822618049

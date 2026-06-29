@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 翰林學士知制誥同修國史欒城李冶撰總率名號天之地爲通弦天之乾爲通股乾之地爲通勾天之川爲邊弦天之西爲邊股西之川爲邊勾日之地爲底弦日之北爲底股北之地爲底勾天之山爲黃廣弦天之金爲股方差也
+  hash: sha256:af1f199eda3d060bf7c5a9111bbfa1f7918f1170c72eb1660d552203b6930fb4
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:c5f312ef3da5cf70b414a255ba9a27470a78c89f036737051db8d5b53d820619

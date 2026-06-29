@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/578
+seq: 578
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 敬齋先生病且革語其子克脩曰吾平生著述死後可盡燔去獨測圓海鏡一書雖九九小數吾常精思致力焉後世必有知者庶可布廣垂永乎先生於六藝百家靡不串貫文集近數百卷常謙謙不自伐惟於此書不忘稱異於易簀之閒想有元妙內得於心者予以先生與先人同牓之故素常兄事克脩克脩兄命予重爲序之予不敢詭論豓藻刻畫無鹽唐突西子直以所聞語意載之於後至元二十四年春三月朔翰林修撰承直郎廣平王德淵後序
+  hash: sha256:7f419007407f29cc7ce45f2d19c4b9f8b1177a6b5b2c2c4ce4885e6c51c8dada
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:7eb0221ada8b4efd6be8255ef99372dd30ccc60b47680a8840959a8563e864be

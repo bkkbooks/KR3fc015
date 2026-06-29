@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/94
+seq: 94
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 邊股內減高弦餘則高股內減大差弦餘則明勾內減底弦即底股內減大勾也又為高弦內減底勾也鋭案於新設第一率則減於底弦即大勾內減底股也又為底勾內減高弦也底勾內減平弦餘即平勾內減小差弦餘即叀股以底勾減於邊弦餘即大股內減邊勾也又為邊股內減平弦也邊弦內減底股與底弦內減邊勾同為皇極弦內減半徑也
+  hash: sha256:a128c33628f9296ca4d5792cbad5732cc4d16c5599ca91d08a7ad1c0c57301a0
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:f5a760d7caa179118047a84e6dfedf28a67e5eeff543750bfc48467ee471d83c

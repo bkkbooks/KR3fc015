@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/312
+seq: 312
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 為城徑也內寄大寄左弦分母然後置天元以大弦通之得為同數與左相消得開立方得二百四十步即城徑也合問元和李鋭覆校敬齊先生測圓海鏡細草卷第五
+  hash: sha256:b806fdd660aa8ab159e1d25d35ac7fe628fd67e7080d5d5bad5a60a8fda578b9
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:a9f730dce4a12b0c8bf2e20388afbbac050ceb1bdc8fb0b1e95a78ffc86516dd

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/498
+seq: 498
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 法曰半虛弦乘三事為實三事為從四虛隅翻開之得半大弦草曰識別得以虛弦減大弦半之為皇極弦以虛弦加大弦半之為皇極勾股共也立天元一為半大弦以二之內減虛弦得折半得為皇極弦也又以虛弦加大弦而半之得為皇極和也和自之得於上又以弦自之得減上位餘得下為二直積合以皇極弦除之不除寄為分母便以此為城徑寄左然後以四之天元減三事共餘又以皇極弦分母通之得為同數與左相消得倒積開得三百四十步倍之即大弦也合問元和李鋭覆校敬齊先生測圓海鏡細草卷第十
+  hash: sha256:dcfd275331cdafca2563dfcb8c633e5ad81c58a39dbda8b16f0bb3bd667b2503
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:7c3dbde23cf25d49ca2b2548f94722bed87d3dd97b4ba3f9b7057fe04005a933

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/484
+seq: 484
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弦也內減四十九餘卽城徑也合問按右大和八問每問於大和外復設二數然多有大和外設一數卽可求者細考其法草所載皆三數並用婉轉求之蓋意在發明三數取用之理非不知其可省也元和李銳覆校敬齋先生測圓海鏡細草卷第九下
+  hash: sha256:ba5b905dac0299607b675d14cd2b03a33668562b57786fa08f2457929446a96a
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:090a339314b68c3495c8057771fd9a7a4300bf4e80e30bbe1c6f6b3a45a45b72

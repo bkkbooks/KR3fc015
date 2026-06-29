@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc015/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 勾弦和二百五十較九十股弦和三百二十較二十弦較和二百四十較一百弦和和四百較六十皇極弦二百八十九勾一百三十六股二百五十五勾股和三百九十一較一百一十九勾弦和四百二十五較一百五十三股弦和五百四十四較三十四
+  hash: sha256:a02cc1d911ede3bb0837a7179d24e309bf30dcfe90080db894e1dd646d9e17fe
+metadata:
+  title: 測圓海鏡細草
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc015.xml
+hash: sha256:7461485cc02e14cf62b5705370a2b785e922dba2f428c320fa3f788bab8837d3
