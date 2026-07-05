@@ -5,7 +5,6 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc015_tls_001-p11.s11}
   - {type: line-break, offset: 0, content: '', id: KX_11_dup11, _xml_error: duplicate-id, _xml_original_id: KX_11}
-  - {type: substitution, offset: 5, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 10, content: '', id: KR3fc015_tls_001-p11.s12}
   - {type: line-break, offset: 10, content: '', id: KX_12_dup11, _xml_error: duplicate-id, _xml_original_id: KX_12}
   - {type: 'tls:seg', offset: 22, content: '', id: KR3fc015_tls_001-p11.s13}
@@ -18,11 +17,9 @@ markers:
   - {type: line-break, offset: 54, content: '', id: KX_16_dup9, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 66, content: '', id: KR3fc015_tls_001-p11.s17}
   - {type: line-break, offset: 66, content: '', id: KX_17_dup8, _xml_error: duplicate-id, _xml_original_id: KX_17}
-  - {type: substitution, offset: 80, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 82, content: '', id: KR3fc015_tls_001-p11.s18}
   - {type: line-break, offset: 82, content: '', id: KX_18_dup8, _xml_error: duplicate-id, _xml_original_id: KX_18}
-  - {type: substitution, offset: 90, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 94, content: '', id: KR3fc015_tls_001-p11.s19}
   - {type: line-break, offset: 94, content: '', id: KX_19_dup9, _xml_error: duplicate-id, _xml_original_id: KX_19}
   back: []
-hash: sha256:78b034d5fe24d58890076a5a165758c5c7b1d71bf79043ac13ca57bd43125da7
+hash: sha256:9ade86dbdc38266caf77015179e5f1058296190157f9ea78ff5ea2cdc8191680

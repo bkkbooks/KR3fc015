@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 而草則存其義以俟知者二者相須不可偏廢顧應祥僅演其開方乘除之數而去其細草蓋亦不得其理矣敬齊先生測圓海鏡細草卷第二元乎李鋭覆校
-  hash: sha256:b1b5ad39cc4a226b5916124e347f656a115048d7c4684980ca46bd3991060440
+  text: 而草則存其義以俟知者二者相須不可偏廢顧應祥僅演其開方乘除之數而去其細草蓋亦不得其理矣敬齋先生測圓海鏡細草卷第二元乎李銳覆校
+  hash: sha256:482edbdeba53d1c71beff61f17fece687772c7787c4e5b8aa2cb5b8339d04c71
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:cb9b68d1cf3c14010689702b5b91ade80d6aec4a8521c1f1e731bc56661ddfbe
+hash: sha256:283827ffd5db35924d8de06b9284afadbb7e47516c476bfaa12762e069364cc4

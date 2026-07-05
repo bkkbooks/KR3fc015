@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 金之山為勾月之地為黃長弦月之泉為股泉之地為勾即勾方差也天之日為上高弦天之旦為股旦之日為勾日之山為下高弦日之朱為股朱之山為勾月之川為上平弦月之青為股青之川為勾
-  hash: sha256:a9398b875c62b532f009602d12ecf8df522bc8cbe74b851b59843f404bf15356
+  text: 金之山爲勾月之地爲黃長弦月之泉爲股泉之地爲勾卽勾方差也天之日爲上高弦天之旦爲股旦之日爲勾日之山爲下高弦日之朱爲股朱之山爲勾月之川爲上平弦月之青爲股青之川爲勾
+  hash: sha256:60e93a14d3a92c34ccf2ec87fd00891bc3fb8645ac58ad3aa080219874f9e02a
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:9a95c00d6794f054b15480d768b7dd6acf2528a47819d8da9c81a76a8f170ba7
+hash: sha256:800d2ae0a13098bc9dd8068772279ae286277c50b0c1fdfa6df8bad89a9255a6

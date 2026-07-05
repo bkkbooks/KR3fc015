@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 今洞淵之為人與書雖不可考而即此一草觀之其取徑遙深而惟變所適亦可見文豹之一班矣至謂其數煩碎宛轉費力特為初學難易而言讀者宜善會也元和李鋭覆校敬齊先生測圓海鏡細草卷第十一
-  hash: sha256:94d9d4fe2cf2c3182a5a18823f7608b229e59554380620104f5cfd7ed5495eeb
+  text: 今洞淵之爲人與書雖不可考而卽此一草觀之其取徑遙深而惟變所適亦可見文豹之一班矣至謂其數煩碎宛轉費力特爲初學難易而言讀者宜善會也元和李銳覆校敬齋先生測圓海鏡細草卷第十一
+  hash: sha256:bf519164b2b88c9478a2fa85d5fd73919be587c8c9cb1877b5e88292f640c4e4
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:4a9c071f76e68a0572b6927dd5f28413147800771cb872cb2a8e9dec85d4e06b
+hash: sha256:143a57e66c5a49777ae72d89bb497c08e989efda0edb1afc12be63588f736d8e
