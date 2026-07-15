@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 勾弦和五十較三十二股弦和八十一較一弦較和七十二較一十弦和和九十較八以上二率城徑與今問正數不同敬齋先生測圓海鏡細草卷第一元和李銳覆校
-  hash: sha256:ea6459d42366abd25d1af75af1296e9ac799c7ba3f644b3d0a69a571d4ee494b
+  text: 勾弦和五十較三十二股弦和八十一較一弦較和七十二較一十弦和和九十較八以上二率城徑與今問正數不同敬齋先生測圓海鏡細草卷第一元和李鋭覆校
+  hash: sha256:ab4665bcd7fa5eff192a13cba37279fad3c4dccb359c031ae6b1d68ab9457af7
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:56ddaa88c72ea068a57e9aaf08dab13b86698d990b408f579a1cf97c939c5c97
+hash: sha256:6c32658bd9e6cad81f95e356bdcf50ed1297253de28081e39fba7711dc85bd43

@@ -5,6 +5,7 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc015_tls_001-p172.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup163, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: substitution, offset: 7, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19475}}
   - {type: 'tls:seg', offset: 13, content: '', id: KR3fc015_tls_001-p172.s2}
   - {type: line-break, offset: 13, content: '', id: KX_2_dup172, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 31, content: '', id: KR3fc015_tls_001-p172.s3}
@@ -20,12 +21,14 @@ markers:
   - {type: line-break, offset: 95, content: '', id: KX_7_dup168, _xml_error: duplicate-id, _xml_original_id: KX_7}
   - {type: 'tls:seg', offset: 112, content: '', id: KR3fc015_tls_001-p172.s8}
   - {type: line-break, offset: 112, content: '', id: KX_8_dup170, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: substitution, offset: 123, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 129, content: '', id: KR3fc015_tls_001-p172.s9}
   - {type: line-break, offset: 129, content: '', id: KX_9_dup170, _xml_error: duplicate-id, _xml_original_id: KX_9}
   - {type: 'tls:seg', offset: 146, content: '', id: KR3fc015_tls_001-p172.s11}
   - {type: line-break, offset: 146, content: '', id: KX_11_dup169, _xml_error: duplicate-id, _xml_original_id: KX_11}
   - {type: 'tls:seg', offset: 163, content: '', id: KR3fc015_tls_001-p172.s12}
   - {type: line-break, offset: 163, content: '', id: KX_12_dup169, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: substitution, offset: 166, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 180, content: '', id: KR3fc015_tls_001-p172.s13}
   - {type: line-break, offset: 180, content: '', id: KX_13_dup168, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg', offset: 197, content: '', id: KR3fc015_tls_001-p172.s14}
@@ -35,11 +38,13 @@ markers:
   - {type: line-break, offset: 213, content: '', id: KX_15_dup165, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 230, content: '', id: KR3fc015_tls_001-p172.s16}
   - {type: line-break, offset: 230, content: '', id: KX_16_dup165, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: substitution, offset: 243, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 247, content: '', id: KR3fc015_tls_001-p172.s17}
   - {type: line-break, offset: 247, content: '', id: KX_17_dup164, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: substitution, offset: 259, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 264, content: '', id: KR3fc015_tls_001-p172.s18}
   - {type: line-break, offset: 264, content: '', id: KX_18_dup166, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: 'tls:seg', offset: 274, content: '', id: KR3fc015_tls_001-p172.s19}
   - {type: line-break, offset: 274, content: '', id: KX_19_dup167, _xml_error: duplicate-id, _xml_original_id: KX_19}
   back: []
-hash: sha256:a769019751ae535739f363485c23839bdecdf1f18b9abf3cc2fece30ef2bd1f2
+hash: sha256:9a9132afe60a7df9ede8114cd070de42ed087ecee2ac72abe2c1db2bba0bf212

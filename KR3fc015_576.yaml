@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 者觀之蓋有茫然莫解其故者矣是書之作殆深憂傳習者難其人而其法遂泯於後世也其謄寫魯魚算式舛訛今悉正之元和李銳覆校敬齋先生測圓海鏡細草卷第十二
-  hash: sha256:4c6aa0347ac6b6b1304173cc49070da2962e649c8699a0a8f2e73b3dbe692807
+  text: 者觀之蓋有茫然莫解其故者矣是書之作殆深憂傳習者難其人而其法遂泯於後世也其謄寫魯魚算式舛訛今悉正之元和李鋭覆校敬齋先生測圓海鏡細草卷第十二
+  hash: sha256:f6b7ac1f7031c9b017b2662fa82d2bf57762f6838aaa8176e242cf9a26a08237
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:ced890a2096814c87f38da0080ee42c9af10f341cb4c0ecddf30a12ae9851517
+hash: sha256:916dc5c4af41dc4ce079beb45dc02899f9899bc7f881f2ba3ca3a077bfc930c2

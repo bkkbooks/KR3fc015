@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 雜糅一十八問第十二卷之分一十四問測圓海鏡目錄
-  hash: sha256:24fd47b421aba472e52077880a1efc5c9d44ab86438e13867e38c02ba5faedb5
+  text: 雜糅一十八問第十二卷之分一十四問測圓海鏡目録
+  hash: sha256:703ae8fec611d355eb682845354f58c30d1f0b1fd101e643eddae524c1c79adc
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:1d106ab5e5afce569c57b1b5951f1138beb5e57575ea651c56e7b8ee2e98fb67
+hash: sha256:dc45981d45b9aaac177649a789b31c3e772e7574434dbc7a4f453c2882269e5e

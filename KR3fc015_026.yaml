@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 泛之山爲勾日之月爲明弦日之南爲股南之月爲勾山之川爲弦山之東爲股東之川爲勾今問正數通弦六百八十勾三百二十股六百勾股和九百二十較二百八十勾弦和一千較三百六十
-  hash: sha256:ca299ab4c322ef639ea0aee66706a7a7cceba19300d3d34de3eb4533a2ad3c21
+  text: 泛之山為勾日之月為明弦日之南為股南之月為勾山之川為弦山之東為股東之川為勾今問正數通弦六百八十勾三百二十股六百勾股和九百二十較二百八十勾弦和一千較三百六十
+  hash: sha256:20739a307dd1c7e642b35a81fa1b6f68ac406c41a63858480030cb5f9bbbf694
 metadata:
   title: 測圓海鏡細草
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc015.xml
-hash: sha256:ef15d420a2190ab9617edb819fc57234783c4043137cbac8e7171f2e953b4d8e
+hash: sha256:d8908a8ad9290dd1fb7e17eb5a3f4fd6d0016ccf4a48ce7501fe52c33f3350d1
